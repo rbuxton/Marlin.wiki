@@ -5,4 +5,4 @@ Welcome to the Bob's Delta wiki!
    * Let's copy the files over and look at the diff in github.
 2. Copying the files over changed our MOTHERBOARD value from BOARD_RAMBO to some ramps thing. I have unstaged that change, and am going to make a commit with their defaults. I unstaged it by toggling the margin from blue to red and green in the Github Desktop Changes view for Marlin\Configuration.h
 3. After committing the changes to take just the defaults of delta printer settings, I discarded the changes to the MOTHERBOARD value, then cleaned up the git status of files by ignoring MarlinOlder.ino changes, and by committing the deletion of MarlineOlder.pde. The ino and pde changes may have been just noise from the Arduino IDE. I dunno, but, now our work space is free of confusing file diffs.
-
+4. The changes to Configuration.h and Configuration_adv.h indicate some of the steps we may need to complete in order to get going with the printer. We have some TODOs setup in the project, lets make sure they're more specific.
