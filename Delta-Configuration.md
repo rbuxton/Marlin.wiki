@@ -15,3 +15,4 @@ Welcome to the Bob's Delta wiki!
 8. Starting to try and connect to the board with pronterface.
    * The windows binaries haven't been update since February 2015. Proceeding with Windows setup for [running Printrun from source.](https://github.com/kliment/Printrun#windows-1)
    * pyglet 1.1.4 link was broken, downloading the tag from bitbucket...
+   * The windows release bat file needs a dll I don't have, and also needs slic3r... I wonder if there were some remotes I needed to initialize... anyways trying toe feb2015 release for now.
