@@ -3,3 +3,6 @@ Welcome to the Bob's Delta wiki!
 1. Configuration.h of the latest Marlin firmware has a header upfront talking about DELTA Printers. It says they have an example configurations for deltas in a directory.
    * [Delta Example Directory](https://github.com/rbuxton/Marlin/tree/xmas-setup-1.0.2-2/Marlin/example_configurations/delta)
    * Let's copy the files over and look at the diff in github.
+2. Copying the files over changed our MOTHERBOARD value from BOARD_RAMBO to some ramps thing. I have unstaged that change, and am going to make a commit with their defaults. I unstaged it by toggling the margin from blue to red and green in the Github Desktop Changes view for Marlin\Configuration.h
+3. After committing the changes to take just the defaults of delta printer settings, I discarded the changes to the MOTHERBOARD value, then cleaned up the git status of files by ignoring MarlinOlder.ino changes, and by committing the deletion of MarlineOlder.pde. The ino and pde changes may have been just noise from the Arduino IDE. I dunno, but, now our work space is free of confusing file diffs.
+
