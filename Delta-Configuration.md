@@ -8,3 +8,8 @@ Welcome to the Bob's Delta wiki!
 4. The changes to Configuration.h and Configuration_adv.h indicate some of the steps we may need to complete in order to get going with the printer. We have some TODOs setup in the project, lets make sure they're more specific.
 5. I've been reviewing the changes from copying over the example configuration files, and I've been making TODO items in the Bob's Delta project corresponding to what should need attention.
 6. I've identified a resource for calibrating delta printers, [A blog post explaining 3 point calibration](http://minow.blogspot.com/index.html#4918805519571907051). It was in the source code near the spot to enable the menu item in LCD controllers.
+7. The blogpost identified some preconditions to proceeding with calibration. It suggests that the distance from the columns, the rod lengths and so on will be adjusted in firmware throughout the procedure. It specified as preconditions:
+   1. Endstops working properly.
+   2. Steps per inch configured properly for each of carriage motors and extruder motors.
+   3. Able to connect and control with pronterface.
+8. Starting to try and connect to the board with pronterface.
